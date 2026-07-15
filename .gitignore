@@ -39,3 +39,12 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# claude code local settings (may contain secrets like webhook URLs)
+.claude/settings.local.json
+
+# telegram bridge downloaded media (personal, not project content)
+scripts/telegram-media/
+
+# playwright mcp test artifacts
+.playwright-mcp/
