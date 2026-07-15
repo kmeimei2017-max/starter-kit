@@ -25,4 +25,8 @@ export const mainNav: NavItem[] = [
     href: "#",
     disabled: true,
   },
+  {
+    title: "로그인",
+    href: "/login",
+  },
 ]
